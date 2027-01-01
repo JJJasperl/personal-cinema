@@ -1,0 +1,30 @@
+{
+  "port": 8098,
+  "jellyfin": {
+    "url": "http://127.0.0.1:8096",
+    "apiKey": "",
+    "libraryName": "Drive 4K"
+  },
+  "tmdb": {
+    "apiKey": "",
+    "language": "en-US"
+  },
+  "storage": {
+    "driveMoviesDir": "G:\\My Drive\\Personal Cinema\\Movies",
+    "stagingDir": "./tmp-ingest",
+    "verifyCloudSync": false,
+    "driveApiToken": ""
+  },
+  "inbox": {
+    "enabled": true,
+    "dir": "./Inbox",
+    "autoIngest": true,
+    "pollIntervalSec": 15
+  },
+  "downloader": {
+    "btAdapter": "none",
+    "btEndpoint": "http://127.0.0.1:8080",
+    "btUsername": "",
+    "btPassword": ""
+  }
+}

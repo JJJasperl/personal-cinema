@@ -1,0 +1,18 @@
+{
+  "providers": [
+    {
+      "id": "blender-open-movies",
+      "name": "Blender Open Movies (CC BY)",
+      "type": "builtin-blender",
+      "enabled": true
+    },
+    {
+      "id": "custom-feed-example",
+      "name": "Custom Authorized Feed Example (JSON/HTTP)",
+      "type": "http-json",
+      "enabled": false,
+      "endpoint": "http://127.0.0.1:9000/api/search?q={query}&year={year}&tmdbId={tmdbId}",
+      "headers": {}
+    }
+  ]
+}

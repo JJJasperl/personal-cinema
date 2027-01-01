@@ -1,0 +1,23 @@
+# Local runtime & private media
+/test-media/
+/jellyfin/
+/data/
+/Movies/
+/Inbox/
+/tmp-ingest/
+
+# Private local configuration & secrets
+.env
+.env.local
+config.local.json
+sources.local.json
+*.local.json
+
+# Build & dependencies
+node_modules/
+web/node_modules/
+dist/
+web/dist/
+*.log
+.DS_Store
+Thumbs.db
